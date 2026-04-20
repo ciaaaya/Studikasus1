@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyek Saya | Fausiah Lango-lango</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">MyPortofolio</h2>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="proyek.html">Proyek</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="proyek" class="proyek-page">
+            <h2 class="section-title">✨ Proyek Unggulan Saya ✨</h2>
+            <div class="proyek-container">
+
+                <!-- Proyek 1 -->
+                <div class="proyek-card">
+                    <img src="https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Aplikasi Todo List" class="proyek-img">
+                    <h3>📋 Aplikasi Todo List</h3>
+                    <p class="short-desc">Aplikasi sederhana untuk mencatat kegiatan sehari-hari.</p>
+                    <button class="btn-detail" onclick="toggleDetail('detail1')">✨ Lihat Detail</button>
+                    <div id="detail1" class="detail-desc" style="display: none;">
+                        <p>Proyek ini dibangun dengan HTML, CSS, dan JavaScript murni. Fitur: tambah tugas, tandai selesai, hapus tugas, dan menyimpan data di localStorage. Desain antarmuka yang bersih dan mudah digunakan.</p>
+                    </div>
+                </div>
+
+                <!-- Proyek 2 -->
+                <div class="proyek-card">
+                    <img src="https://images.pexels.com/photos/53621/calculator-calculation-insurance-finance-53621.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Kalkulator Sederhana" class="proyek-img">
+                    <h3>🧮 Kalkulator Sederhana</h3>
+                    <p class="short-desc">Kalkulator dengan operasi dasar matematika.</p>
+                    <button class="btn-detail" onclick="toggleDetail('detail2')">✨ Lihat Detail</button>
+                    <div id="detail2" class="detail-desc" style="display: none;">
+                        <p>Kalkulator ini mendukung penjumlahan, pengurangan, perkalian, pembagian, dan reset. Dibuat dengan CSS Grid untuk tata letak tombol yang rapi dan responsif. Animasi tombol saat ditekan.</p>
+                    </div>
+                </div>
+
+                <!-- Proyek 3 -->
+                <div class="proyek-card">
+                    <img src="https://images.pexels.com/photos/209831/pexels-photo-209831.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Website Cuaca" class="proyek-img">
+                    <h3>🌤️ Website Cuaca</h3>
+                    <p class="short-desc">Menampilkan cuaca berdasarkan nama kota.</p>
+                    <button class="btn-detail" onclick="toggleDetail('detail3')">✨ Lihat Detail</button>
+                    <div id="detail3" class="detail-desc" style="display: none;">
+                        <p>Menggunakan API OpenWeatherMap. Pengguna bisa mencari cuaca di kota mana pun, dan data ditampilkan secara dinamis. Menampilkan suhu, kelembaban, dan kondisi cuaca terkini.</p>
+                    </div>
+                </div>
+
+                <!-- Proyek 4 -->
+                <div class="proyek-card">
+                    <img src="https://images.pexels.com/photos/1578750/pexels-photo-1578750.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Gallery Foto Responsif" class="proyek-img">
+                    <h3>🖼️ Gallery Foto Responsif</h3>
+                    <p class="short-desc">Galeri foto dengan efek lightbox.</p>
+                    <button class="btn-detail" onclick="toggleDetail('detail4')">✨ Lihat Detail</button>
+                    <div id="detail4" class="detail-desc" style="display: none;">
+                        <p>Galeri ini menggunakan CSS Grid untuk layout responsif. Saat gambar diklik, akan muncul modal dengan gambar yang lebih besar. Mendukung navigasi geser (swipe) di perangkat mobile.</p>
+                    </div>
+                </div>
+
+                <!-- Proyek 5 -->
+                <div class="proyek-card">
+                    <img src="https://images.pexels.com/photos/669615/pexels-photo-669615.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Form Validasi Real-time" class="proyek-img">
+                    <h3>✅ Form Validasi Real-time</h3>
+                    <p class="short-desc">Form dengan validasi langsung saat mengetik.</p>
+                    <button class="btn-detail" onclick="toggleDetail('detail5')">✨ Lihat Detail</button>
+                    <div id="detail5" class="detail-desc" style="display: none;">
+                        <p>Form ini memvalidasi nama, email, dan pesan secara langsung. Email dicek formatnya, dan pesan minimal 20 karakter. Pesan error muncul di bawah field dengan animasi halus.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Fausiah Lango-lango. Dibuat dengan ❤️ untuk tugas studi kasus.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

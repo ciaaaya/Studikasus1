@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Saya | Fausiah Lango-lango</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">MyPortofolio</h2>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="proyek.html">Proyek</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="kontak" class="kontak-page">
+            <h2 class="section-title">📬 Hubungi Saya</h2>
+            <p class="kontak-deskripsi">Ada pertanyaan atau ingin berkolaborasi? Isi form di bawah ini ya!</p>
+            
+            <div id="error-message" class="message error"></div>
+            <div id="success-message" class="message success"></div>
+
+            <form id="contact-form" onsubmit="validasiForm(event)">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap:</label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Alamat Email:</label>
+                    <input type="email" id="email" name="email" placeholder="contoh@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="pesan">Pesan:</label>
+                    <textarea id="pesan" name="pesan" rows="5" placeholder="Minimal 20 karakter..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Kirim Pesan ✨</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Fausiah Lango-lango. Dibuat dengan ❤️ untuk tugas studi kasus.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
